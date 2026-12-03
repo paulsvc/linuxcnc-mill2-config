@@ -62,6 +62,8 @@ setp lcec.0.EL5101_ENC.enc-pos-scale [SPINDLE_0]INPUT_SCALE
 # Connect the Position to the Motion Controller (for threading/tapping)
 net spindle-revs <= lcec.0.EL5101_ENC.enc-pos
 net spindle-revs => spindle.0.revs
+# Connect the Spindle Index (C-channel) for rigid tapping / threading sync
+net spindle-index-enable <=> lcec.0.EL5101_ENC.enc-index-c-enable
 
 # --- SPINDLE VELOCITY FILTERING ---
 
